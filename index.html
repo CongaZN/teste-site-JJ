@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JJ MDF ACRÍLICO - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gold': '#FFD700',
+                        'dark-gold': '#B8860B'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .whatsapp-float:hover {
+            background-color: #20ba5a;
+            transform: scale(1.1);
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #000000 0%, #333333 50%, #FFD700 100%);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="bg-black text-white shadow-lg">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-gold">JJ MDF ACRÍLICO</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" onclick="showPage('home')" class="hover:text-gold transition-colors cursor-pointer font-medium" id="nav-home">Home</a>
+                    <a href="#" onclick="showPage('produtos')" class="hover:text-gold transition-colors cursor-pointer font-medium" id="nav-produtos">Produtos</a>
+                    <a href="#" onclick="showPage('sobre')" class="hover:text-gold transition-colors cursor-pointer font-medium" id="nav-sobre">Sobre a Loja</a>
+                    <a href="#" onclick="showPage('contato')" class="hover:text-gold transition-colors cursor-pointer font-medium" id="nav-contato">Contato</a>
+                </div>
+                <div class="md:hidden">
+                    <button onclick="toggleMobileMenu()" class="text-white focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+                <a href="#" onclick="showPage('home')" class="block hover:text-gold transition-colors cursor-pointer font-medium">Home</a>
+                <a href="#" onclick="showPage('produtos')" class="block hover:text-gold transition-colors cursor-pointer font-medium">Produtos</a>
+                <a href="#" onclick="showPage('sobre')" class="block hover:text-gold transition-colors cursor-pointer font-medium">Sobre a Loja</a>
+                <a href="#" onclick="showPage('contato')" class="block hover:text-gold transition-colors cursor-pointer font-medium">Contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- HOME PAGE -->
+        <div id="home-page" class="page">
+            <!-- Hero Section -->
+            <section class="hero-gradient text-white py-20">
+                <div class="container mx-auto px-4 text-center">
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6">JJ MDF ACRÍLICO</h1>
+                    <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Especialistas em produtos de MDF e acrílico de alta qualidade. Transformamos suas ideias em realidade com precisão e excelência.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="https://wa.me/5511971616428?text=Olá! Gostaria de solicitar um orçamento para produtos da JJ MDF ACRÍLICO." 
+                           target="_blank" 
+                           class="bg-gold hover:bg-dark-gold text-black font-bold py-4 px-8 rounded-lg text-lg transition-colors inline-flex items-center justify-center">
+                            📱 Solicite seu Orçamento no WhatsApp
+                        </a>
+                        <button onclick="showPage('produtos')" class="bg-transparent border-2 border-gold hover:bg-gold hover:text-black text-gold font-bold py-4 px-8 rounded-lg text-lg transition-colors">
+                            Ver Produtos
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="py-16 bg-gray-50">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-4xl font-bold text-center mb-12 text-black">Por que escolher a JJ MDF ACRÍLICO?</h2>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="text-center p-6 bg-white rounded-lg shadow-lg card-hover">
+                            <div class="text-5xl mb-4">🎯</div>
+                            <h3 class="text-xl font-bold mb-4 text-black">Precisão</h3>
+                            <p class="text-gray-600">Cortes e acabamentos com precisão milimétrica para garantir a qualidade dos seus projetos.</p>
+                        </div>
+                        <div class="text-center p-6 bg-white rounded-lg shadow-lg card-hover">
+                            <div class="text-5xl mb-4">⚡</div>
+                            <h3 class="text-xl font-bold mb-4 text-black">Agilidade</h3>
+                            <p class="text-gray-600">Entrega rápida e eficiente para atender seus prazos sem comprometer a qualidade.</p>
+                        </div>
+                        <div class="text-center p-6 bg-white rounded-lg shadow-lg card-hover">
+                            <div class="text-5xl mb-4">💎</div>
+                            <h3 class="text-xl font-bold mb-4 text-black">Qualidade</h3>
+                            <p class="text-gray-600">Materiais premium e acabamento impecável em todos os nossos produtos.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Products Preview -->
+            <section class="py-16">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-4xl font-bold text-center mb-12 text-black">Nossos Produtos em Destaque</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                            <div class="h-48 bg-gradient-to-br from-gray-200 to-gray-300 flex items-center justify-center">
+                                <span class="text-4xl">📋</span>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="font-bold text-lg mb-2">Placas MDF</h3>
+                                <p class="text-gray-600 text-sm">Placas de MDF em diversas espessuras</p>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                            <div class="h-48 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+                                <span class="text-4xl">🔷</span>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="font-bold text-lg mb-2">Acrílico Transparente</h3>
+                                <p class="text-gray-600 text-sm">Chapas acrílicas cristal de alta qualidade</p>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                            <div class="h-48 bg-gradient-to-br from-yellow-100 to-gold flex items-center justify-center">
+                                <span class="text-4xl">✨</span>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="font-bold text-lg mb-2">Peças Personalizadas</h3>
+                                <p class="text-gray-600 text-sm">Cortes e gravações sob medida</p>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                            <div class="h-48 bg-gradient-to-br from-green-100 to-green-200 flex items-center justify-center">
+                                <span class="text-4xl">🎨</span>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="font-bold text-lg mb-2">Acrílico Colorido</h3>
+                                <p class="text-gray-600 text-sm">Variedade de cores e acabamentos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- PRODUTOS PAGE -->
+        <div id="produtos-page" class="page hidden">
+            <section class="py-16">
+                <div class="container mx-auto px-4">
+                    <h1 class="text-4xl font-bold text-center mb-4 text-black">Nossos Produtos</h1>
+                    <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Confira nossa linha completa de produtos em MDF e acrílico, todos com a qualidade JJ que você já conhece.</p>
+                    
+                    <!-- MDF Products -->
+                    <div class="mb-16">
+                        <h2 class="text-3xl font-bold mb-8 text-black border-b-2 border-gold pb-2">Produtos em MDF</h2>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                                <div class="h-64 bg-gradient-to-br from-amber-100 to-amber-200 flex items-center justify-center">
+                                    <span class="text-6xl">📋</span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-bold text-xl mb-3">Placas MDF Cru</h3>
+                                    <p class="text-gray-600 mb-4">Placas de MDF em diversas espessuras (3mm, 6mm, 9mm, 12mm, 15mm, 18mm). Ideal para móveis, divisórias e projetos diversos.</p>
+                                    <div class="text-gold font-bold">Sob consulta</div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                                <div class="h-64 bg-gradient-to-br from-brown-100 to-amber-200 flex items-center justify-center">
+                                    <span class="text-6xl">🪵</span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-bold text-xl mb-3">MDF Revestido</h3>
+                                    <p class="text-gray-600 mb-4">MDF com revestimento melamínico em diversas cores e texturas. Acabamento durável e resistente.</p>
+                                    <div class="text-gold font-bold">Sob consulta</div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                                <div class="h-64 bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center">
+                                    <span class="text-6xl">⚙️</span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-bold text-xl mb-3">Peças Cortadas</h3>
+                                    <p class="text-gray-600 mb-4">Cortes precisos sob medida em MDF. Formas geométricas, letras, logos e desenhos personalizados.</p>
+                                    <div class="text-gold font-bold">Sob consulta</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Acrylic Products -->
+                    <div>
+                        <h2 class="text-3xl font-bold mb-8 text-black border-b-2 border-gold pb-2">Produtos em Acrílico</h2>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                                <div class="h-64 bg-gradient-to-br from-blue-50 to-blue-100 flex items-center justify-center">
+                                    <span class="text-6xl">🔷</span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-bold text-xl mb-3">Acrílico Transparente</h3>
+                                    <p class="text-gray-600 mb-4">Chapas acrílicas cristal em diversas espessuras (2mm, 3mm, 5mm, 8mm, 10mm). Transparência e resistência superiores.</p>
+                                    <div class="text-gold font-bold">Sob consulta</div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                                <div class="h-64 bg-gradient-to-br from-red-100 to-purple-100 flex items-center justify-center">
+                                    <span class="text-6xl">🎨</span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-bold text-xl mb-3">Acrílico Colorido</h3>
+                                    <p class="text-gray-600 mb-4">Ampla variedade de cores: branco, preto, vermelho, azul, verde, amarelo e muito mais. Acabamento fosco ou brilhante.</p>
+                                    <div class="text-gold font-bold">Sob consulta</div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                                <div class="h-64 bg-gradient-to-br from-yellow-100 to-gold flex items-center justify-center">
+                                    <span class="text-6xl">✨</span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-bold text-xl mb-3">Gravação e Corte</h3>
+                                    <p class="text-gray-600 mb-4">Serviços de gravação a laser e cortes personalizados em acrílico. Logos, textos e formas complexas com precisão.</p>
+                                    <div class="text-gold font-bold">Sob consulta</div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                                <div class="h-64 bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center">
+                                    <span class="text-6xl">🏷️</span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-bold text-xl mb-3">Placas de Sinalização</h3>
+                                    <p class="text-gray-600 mb-4">Placas personalizadas para sinalização, identificação e comunicação visual. Diversos tamanhos e cores.</p>
+                                    <div class="text-gold font-bold">Sob consulta</div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                                <div class="h-64 bg-gradient-to-br from-green-100 to-teal-100 flex items-center justify-center">
+                                    <span class="text-6xl">🏆</span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-bold text-xl mb-3">Troféus e Brindes</h3>
+                                    <p class="text-gray-600 mb-4">Troféus, placas de homenagem e brindes corporativos em acrílico. Personalizados conforme sua necessidade.</p>
+                                    <div class="text-gold font-bold">Sob consulta</div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                                <div class="h-64 bg-gradient-to-br from-purple-100 to-pink-100 flex items-center justify-center">
+                                    <span class="text-6xl">📱</span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-bold text-xl mb-3">Displays e Suportes</h3>
+                                    <p class="text-gray-600 mb-4">Displays para produtos, suportes para celular, porta-folders e organizadores em acrílico transparente ou colorido.</p>
+                                    <div class="text-gold font-bold">Sob consulta</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- SOBRE PAGE -->
+        <div id="sobre-page" class="page hidden">
+            <section class="py-16">
+                <div class="container mx-auto px-4">
+                    <div class="max-w-4xl mx-auto">
+                        <h1 class="text-4xl font-bold text-center mb-8 text-black">Sobre a JJ MDF ACRÍLICO</h1>
+                        
+                        <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                            <h2 class="text-2xl font-bold mb-6 text-black border-b-2 border-gold pb-2">Nossa História</h2>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                A JJ MDF ACRÍLICO nasceu da paixão por transformar ideias em realidade através de materiais de alta qualidade. Fundada com o objetivo de oferecer soluções completas em MDF e acrílico, nossa empresa se consolidou no mercado pela excelência em produtos e atendimento personalizado.
+                            </p>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                Ao longo dos anos, desenvolvemos expertise em cortes precisos, gravações detalhadas e acabamentos impecáveis, atendendo desde pequenos projetos pessoais até grandes demandas corporativas.
+                            </p>
+                            <p class="text-gray-600 leading-relaxed">
+                                Nossa missão é proporcionar aos nossos clientes produtos de qualidade superior, com agilidade na entrega e preços competitivos, sempre mantendo o compromisso com a satisfação total.
+                            </p>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-8 mb-8">
+                            <div class="bg-white rounded-lg shadow-lg p-6">
+                                <h3 class="text-xl font-bold mb-4 text-black flex items-center">
+                                    <span class="text-2xl mr-3">🎯</span>
+                                    Nossa Missão
+                                </h3>
+                                <p class="text-gray-600">
+                                    Fornecer produtos em MDF e acrílico de alta qualidade, com precisão técnica e atendimento personalizado, superando as expectativas dos nossos clientes.
+                                </p>
+                            </div>
+                            
+                            <div class="bg-white rounded-lg shadow-lg p-6">
+                                <h3 class="text-xl font-bold mb-4 text-black flex items-center">
+                                    <span class="text-2xl mr-3">👁️</span>
+                                    Nossa Visão
+                                </h3>
+                                <p class="text-gray-600">
+                                    Ser referência no mercado de MDF e acrílico, reconhecida pela inovação, qualidade e compromisso com a satisfação dos clientes.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-lg shadow-lg p-8">
+                            <h2 class="text-2xl font-bold mb-6 text-black border-b-2 border-gold pb-2">Nossos Diferenciais</h2>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="flex items-start">
+                                    <span class="text-2xl mr-4 mt-1">⚡</span>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-2">Agilidade na Entrega</h4>
+                                        <p class="text-gray-600">Processos otimizados para garantir prazos de entrega rápidos sem comprometer a qualidade.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <span class="text-2xl mr-4 mt-1">🔧</span>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-2">Equipamentos Modernos</h4>
+                                        <p class="text-gray-600">Tecnologia de ponta para cortes precisos e acabamentos perfeitos em todos os produtos.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <span class="text-2xl mr-4 mt-1">👥</span>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-2">Atendimento Personalizado</h4>
+                                        <p class="text-gray-600">Equipe especializada para orientar e desenvolver soluções específicas para cada projeto.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <span class="text-2xl mr-4 mt-1">💎</span>
+                                    <div>
+                                        <h4 class="font-bold text-lg mb-2">Qualidade Garantida</h4>
+                                        <p class="text-gray-600">Rigoroso controle de qualidade em todas as etapas do processo produtivo.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- CONTATO PAGE -->
+        <div id="contato-page" class="page hidden">
+            <section class="py-16">
+                <div class="container mx-auto px-4">
+                    <h1 class="text-4xl font-bold text-center mb-8 text-black">Entre em Contato</h1>
+                    <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+                        Estamos prontos para atender você! Entre em contato conosco para orçamentos, dúvidas ou informações sobre nossos produtos.
+                    </p>
+                    
+                    <div class="max-w-4xl mx-auto">
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <!-- Contact Info -->
+                            <div class="bg-white rounded-lg shadow-lg p-8">
+                                <h2 class="text-2xl font-bold mb-6 text-black border-b-2 border-gold pb-2">Informações de Contato</h2>
+                                
+                                <div class="space-y-6">
+                                    <div class="flex items-start">
+                                        <span class="text-2xl mr-4 mt-1">📱</span>
+                                        <div>
+                                            <h4 class="font-bold text-lg mb-2">WhatsApp</h4>
+                                            <p class="text-gray-600">+55 (11) 97161-6428</p>
+                                            <p class="text-sm text-gray-500">Atendimento de segunda a sexta, das 8h às 18h</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <span class="text-2xl mr-4 mt-1">📧</span>
+                                        <div>
+                                            <h4 class="font-bold text-lg mb-2">E-mail</h4>
+                                            <p class="text-gray-600">contato@jjmdfacrilico.com.br</p>
+                                            <p class="text-sm text-gray-500">Respondemos em até 24 horas</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <span class="text-2xl mr-4 mt-1">📍</span>
+                                        <div>
+                                            <h4 class="font-bold text-lg mb-2">Endereço</h4>
+                                            <p class="text-gray-600">Rua das Indústrias, 123<br>Bairro Industrial<br>São Paulo - SP<br>CEP: 01234-567</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <span class="text-2xl mr-4 mt-1">🕒</span>
+                                        <div>
+                                            <h4 class="font-bold text-lg mb-2">Horário de Funcionamento</h4>
+                                            <p class="text-gray-600">
+                                                Segunda a Sexta: 8h às 18h<br>
+                                                Sábado: 8h às 12h<br>
+                                                Domingo: Fechado
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Contact Form -->
+                            <div class="bg-white rounded-lg shadow-lg p-8">
+                                <h2 class="text-2xl font-bold mb-6 text-black border-b-2 border-gold pb-2">Envie sua Mensagem</h2>
+
+                                
+                                <form id="contact-form" class="space-y-4" onsubmit="sendToWhatsApp(event)">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Nome Completo</label>
+                                        <input type="text" id="nome" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent" placeholder="Seu nome completo" required>
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">E-mail</label>
+                                        <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent" placeholder="seu@email.com" required>
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Telefone</label>
+                                        <input type="tel" id="telefone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent" placeholder="(11) 99999-9999" required>
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Assunto</label>
+                                        <select id="assunto" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent" required>
+                                            <option value="">Selecione um assunto</option>
+                                            <option value="Orçamento">Orçamento</option>
+                                            <option value="Dúvidas sobre produtos">Dúvidas sobre produtos</option>
+                                            <option value="Suporte">Suporte</option>
+                                            <option value="Outros">Outros</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Mensagem</label>
+                                        <textarea id="mensagem" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent" placeholder="Descreva seu projeto ou dúvida..." required></textarea>
+                                    </div>
+                                    
+                                    <button type="submit" class="w-full bg-gold hover:bg-dark-gold text-black font-bold py-3 px-6 rounded-lg transition-colors">
+                                        Enviar para WhatsApp
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                        
+                        <!-- WhatsApp CTA -->
+                        <div class="mt-12 text-center">
+                            <div class="bg-green-50 border border-green-200 rounded-lg p-8">
+                                <h3 class="text-2xl font-bold mb-4 text-black">Prefere falar direto conosco?</h3>
+                                <p class="text-gray-600 mb-6">Clique no botão abaixo e fale conosco pelo WhatsApp agora mesmo!</p>
+                                <a href="https://wa.me/5511971616428?text=Olá! Gostaria de saber mais sobre os produtos da JJ MDF ACRÍLICO." 
+                                   target="_blank" 
+                                   class="inline-flex items-center bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-lg text-lg transition-colors">
+                                    <span class="text-2xl mr-3">📱</span>
+                                    Falar no WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-gold">JJ MDF ACRÍLICO</h3>
+                    <p class="text-gray-300 text-sm">Especialistas em produtos de MDF e acrílico de alta qualidade.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Navegação</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" onclick="showPage('home')" class="text-gray-300 hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="#" onclick="showPage('produtos')" class="text-gray-300 hover:text-gold transition-colors">Produtos</a></li>
+                        <li><a href="#" onclick="showPage('sobre')" class="text-gray-300 hover:text-gold transition-colors">Sobre</a></li>
+                        <li><a href="#" onclick="showPage('contato')" class="text-gray-300 hover:text-gold transition-colors">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Produtos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><span class="text-gray-300">Placas MDF</span></li>
+                        <li><span class="text-gray-300">Acrílico Transparente</span></li>
+                        <li><span class="text-gray-300">Acrílico Colorido</span></li>
+                        <li><span class="text-gray-300">Cortes Personalizados</span></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contato</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="text-gray-300">📱 (11) 97161-6428</li>
+                        <li class="text-gray-300">📧 contato@jjmdfacrilico.com.br</li>
+                        <li class="text-gray-300">📍 São Paulo - SP</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300 text-sm">&copy; 2024 JJ MDF ACRÍLICO. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511971616428?text=Olá! Gostaria de saber mais sobre os produtos da JJ MDF ACRÍLICO." 
+       target="_blank" 
+       class="whatsapp-float group"
+       title="Fale Conosco no WhatsApp">
+        <span class="text-2xl">📱</span>
+        <div class="absolute right-16 top-1/2 transform -translate-y-1/2 bg-white text-black px-3 py-2 rounded-lg shadow-lg text-sm font-medium whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            Fale Conosco no WhatsApp
+        </div>
+    </a>
+
+    <script>
+        // Page navigation
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.add('hidden'));
+            
+            // Show selected page
+            document.getElementById(pageId + '-page').classList.remove('hidden');
+            
+            // Update navigation active state
+            const navLinks = document.querySelectorAll('[id^="nav-"]');
+            navLinks.forEach(link => link.classList.remove('text-gold'));
+            document.getElementById('nav-' + pageId).classList.add('text-gold');
+            
+            // Close mobile menu
+            document.getElementById('mobile-menu').classList.add('hidden');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            showPage('home');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuButton = event.target.closest('button');
+            
+            if (!menuButton && !mobileMenu.contains(event.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Send form data to WhatsApp
+        function sendToWhatsApp(event) {
+            event.preventDefault();
+            
+            const nome = document.getElementById('nome').value;
+            const email = document.getElementById('email').value;
+            const telefone = document.getElementById('telefone').value;
+            const assunto = document.getElementById('assunto').value;
+            const mensagem = document.getElementById('mensagem').value;
+            
+            const whatsappMessage = `Olá! Meu nome é ${nome}.
+
+📧 E-mail: ${email}
+📱 Telefone: ${telefone}
+📋 Assunto: ${assunto}
+
+💬 Mensagem:
+${mensagem}
+
+Aguardo retorno. Obrigado!`;
+            
+            const whatsappURL = `https://wa.me/5511971616428?text=${encodeURIComponent(whatsappMessage)}`;
+            window.open(whatsappURL, '_blank');
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97a93595e69c8b18',t:'MTc1NzExMTgyNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
